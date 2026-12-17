@@ -30,4 +30,4 @@ Tech Used
 
 Files
 - `app.py` - Version 1.0, original model
-- `app_v2.py` - Version 2.0, upgraded
+- `apple.py` - Version 2.0, upgraded
