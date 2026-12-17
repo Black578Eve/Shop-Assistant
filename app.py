@@ -6,8 +6,13 @@ from sklearn.metrics import accuracy_score, precision_score, recall_score
 st.title("Will this customer BUY?")
 st.write("Updated Shop Assistant ML model 2.0- @Black578Eve")
 
-X = [[10,5],[2,1],[15,8],[1,0],[20,10],[3,2],[12,6],[4,1],[18,9],[5,3]]
-y = [1,0,1,0,1,0,1,0,1,0]
+X = [[10,5],[2,1],[15,8],[1,0],[20,10],[3,2],[12,6],[4,1],[18,9],[5,3],
+     [8,2],[6,7],[14,3],[7,4],[9,9],[11,2],[16,5],[3,6],[13,7],[6,1],
+     [19,4],[8,8],[4,5],[17,11],[2,3],[12,2],[9,4],[15,12],[5,8],[20,6]]
+
+y = [1,0,1,0,1,0,1,0,1,0,
+     0,1,1,0,1,0,1,0,1,0,
+     1,1,0,1,0,0,1,1,0,1]
 
 # Split data: train on some, test on the rest
 X_train, X_test, y_train, y_test = train_test_split(
