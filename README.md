@@ -1,6 +1,6 @@
 Shop Assistant - Will This Customer BUY?
 
-My first deployed Machine Learning model, built and deployed with my phone.
+My first deployed Machine Learning model, built and deployed with my laptop.
 
 **Live App:** https://black578eve-shop.streamlit.app/
 **Author:** @Black578Eve
