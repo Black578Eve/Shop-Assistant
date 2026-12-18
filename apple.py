@@ -40,12 +40,6 @@ minutes = st.slider("Minutes spent", 0, 30, 10)
 clicks = st.slider("Number of clicks", 0, 15, 5)
 
 if st.button("Predict"):
-    result = model.predict([[minutes, clicks]])[0]
-    if result == 1:
-        st.success("This customer WILL BUY")
-    else:
-        st.error("This customer will NOT buy")
-if st.button("Predict"):
     if minutes == 0:
         st.error("Customer will NOT buy - 0 minutes spent")
     elif clicks == 0:
