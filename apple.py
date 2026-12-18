@@ -45,3 +45,14 @@ if st.button("Predict"):
         st.success("This customer WILL BUY")
     else:
         st.error("This customer will NOT buy")
+if st.button("Predict"):
+    if minutes == 0:
+        st.error("Customer will NOT buy - 0 minutes spent")
+    elif clicks == 0:
+        st.error("Customer will NOT buy - 0 clicks")
+    else:
+        result = model.predict([[minutes, clicks]])[0]
+        if result == 1:
+            st.success("Customer WILL buy")
+        else:
+            st.error("Customer will NOT buy")
